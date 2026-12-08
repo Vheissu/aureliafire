@@ -1,0 +1,135 @@
+{
+  "name": "@vheissu/aureliafire",
+  "version": "0.1.0",
+  "description": "Firebase integration for Aurelia 2 with DI services, TC39 decorators, binding commands, and router guards",
+  "type": "module",
+  "sideEffects": false,
+  "license": "MIT",
+  "homepage": "https://github.com/Vheissu/aureliafire#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vheissu/aureliafire.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Vheissu/aureliafire/issues"
+  },
+  "keywords": [
+    "aurelia",
+    "aurelia2",
+    "firebase",
+    "firestore",
+    "firebase-auth",
+    "realtime-database",
+    "firebase-storage",
+    "aureliafire"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "Dwayne Charrington <dwaynecharrington@gmail.com>",
+  "engines": {
+    "node": ">=20.16.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./app": {
+      "types": "./dist/app.d.ts",
+      "import": "./dist/app.js",
+      "require": "./dist/app.cjs"
+    },
+    "./auth": {
+      "types": "./dist/auth.d.ts",
+      "import": "./dist/auth.js",
+      "require": "./dist/auth.cjs"
+    },
+    "./firestore": {
+      "types": "./dist/firestore.d.ts",
+      "import": "./dist/firestore.js",
+      "require": "./dist/firestore.cjs"
+    },
+    "./database": {
+      "types": "./dist/database.d.ts",
+      "import": "./dist/database.js",
+      "require": "./dist/database.cjs"
+    },
+    "./storage": {
+      "types": "./dist/storage.d.ts",
+      "import": "./dist/storage.js",
+      "require": "./dist/storage.cjs"
+    },
+    "./functions": {
+      "types": "./dist/functions.d.ts",
+      "import": "./dist/functions.js",
+      "require": "./dist/functions.cjs"
+    },
+    "./analytics": {
+      "types": "./dist/analytics.d.ts",
+      "import": "./dist/analytics.js",
+      "require": "./dist/analytics.cjs"
+    },
+    "./remote-config": {
+      "types": "./dist/remote-config.d.ts",
+      "import": "./dist/remote-config.js",
+      "require": "./dist/remote-config.cjs"
+    },
+    "./router": {
+      "types": "./dist/router.d.ts",
+      "import": "./dist/router.js",
+      "require": "./dist/router.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "peerDependencies": {
+    "@aurelia/expression-parser": "^2.0.0-rc.1 || ^2.0.0",
+    "@aurelia/kernel": "^2.0.0-rc.1 || ^2.0.0",
+    "@aurelia/router": "^2.0.0-rc.1 || ^2.0.0",
+    "@aurelia/runtime": "^2.0.0-rc.1 || ^2.0.0",
+    "@aurelia/runtime-html": "^2.0.0-rc.1 || ^2.0.0",
+    "@aurelia/template-compiler": "^2.0.0-rc.1 || ^2.0.0",
+    "firebase": "^11.0.0 || ^12.0.0 || ^13.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@aurelia/router": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@aurelia/expression-parser": "2.0.0-rc.2",
+    "@aurelia/kernel": "2.0.0-rc.2",
+    "@aurelia/platform-browser": "2.0.0-rc.2",
+    "@aurelia/router": "2.0.0-rc.2",
+    "@aurelia/runtime": "2.0.0-rc.2",
+    "@aurelia/runtime-html": "2.0.0-rc.2",
+    "@aurelia/template-compiler": "2.0.0-rc.2",
+    "@aurelia/testing": "2.0.0-rc.2",
+    "@eslint/js": "^9.25.0",
+    "eslint": "^9.25.0",
+    "firebase": "^13.4.0",
+    "globals": "^16.0.0",
+    "jsdom": "^26.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.30.0",
+    "vitest": "^3.1.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src test"
+  }
+}
