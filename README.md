@@ -1,5 +1,7 @@
 # Aureliafire
 
+**[Documentation](https://vheissu.github.io/aureliafire/)**
+
 Firebase integration for Aurelia 2. Built around Aurelia's own DI container, TC39 decorators, custom binding commands, and lifecycle hooks instead of Zone.js or RxJS.
 
 Register the plugin once and resolve raw Firebase SDK instances or Aureliafire's reactive services on demand. Services stay lazy until something asks for them, and listeners tear down automatically when a component unbinds.
